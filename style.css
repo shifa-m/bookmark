@@ -1,0 +1,63 @@
+*{
+            padding: 0;
+            margin: 0;
+}
+h1{
+            background-color: gray;
+            text-align: center;
+            padding: 20px;
+            color: aliceblue;
+}
+main{
+            margin: 30px;
+            display: flex;
+            justify-content: center;
+}
+
+.bookmark-form{
+            display: flex;
+            margin-bottom: 10px;
+}
+input[type='url']{
+            flex: 1;
+            padding: 10px;
+            
+}
+button#addBookmark{
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-left: 6px;
+}
+button#addBookmark:hover{
+            background-color: #160af3;
+}
+
+button#deleteAll{
+            background-color: red;
+            color: #fff;
+            cursor: pointer;
+            border: none;
+            padding: 10px 20px;
+            margin-left: 10px;
+            font-weight: 600;
+}
+button#deleteAll:hover{
+            background-color: #f80404;
+}
+
+.bookmark-item{
+            background-color: #f5f5f5;
+            padding: 10px;
+            border: 2px solid #1d22b3;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            background-color: #e6f2f5;
+
+}
